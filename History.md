@@ -1,0 +1,2 @@
+## The history of the library
+I originally created this library for [vestra hub v5](https://vestrahub.com) because the owner told me he needed one. After some back and forth he told me he would pay me for the library with access to [vestra hub v5](https://vestrahub.com) which was $10 at the time. I agreed since I was doing it for free anyways.
